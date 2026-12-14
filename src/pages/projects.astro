@@ -2,13 +2,43 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import HorizontalCard from "../components/HorizontalCard.astro";
 
+import areashot from "../assets/projects/areashot.png";
 import bankingapp from "../assets/projects/bankingapp.png";
 import calendaricon from "../assets/projects/calendaricon.png";
+import capstroke from "../assets/projects/capstroke.png";
 import deadwood from "../assets/projects/deadwood.png";
+import dotmatrix from "../assets/projects/dotmatrix.png";
 import nextjs from "../assets/projects/nextjs.png";
 import petapp from "../assets/projects/petapp.png";
+import purrsistence from "../assets/projects/purrsistence.png";
+import steamreviews from "../assets/projects/steamreviews.png";
+import thesis from "../assets/projects/thesis.png";
 
 const projects = [
+  {
+    title: "Bachelor's Thesis",
+    img: thesis,
+    desc: "Usability evaluation and Figma redesign of the HYPO NOE mobile banking app, tested against a replica of the current app in a user study",
+    url: "https://github.com/frvnzz/Thesis",
+  },
+  {
+    title: "Purrsistence",
+    img: purrsistence,
+    desc: "Android habit and time tracker developed with Kotlin in a team of 6, where completed goals earn fish to adopt virtual cats",
+    url: "https://frvnzz.github.io/purrsistence/",
+  },
+  {
+    title: "capstroke",
+    img: capstroke,
+    desc: "Keycap images for the controls section of a README, generated with TypeScript and embedded with a single link",
+    url: "https://capstroke.github.io",
+  },
+  {
+    title: "Steam Review Bias",
+    img: steamreviews,
+    desc: "Scrollytelling page about who writes Steam reviews and who doesn't, made with R and Quarto in a team of 2 (in German)",
+    url: "https://frvnzz.github.io/steam-review-bias/",
+  },
   {
     title: "Deadwood",
     img: deadwood,
@@ -26,6 +56,18 @@ const projects = [
     img: calendaricon,
     desc: "Native Android app developed with Kotlin",
     url: "https://marcfichtl.github.io/habittracker/",
+  },
+  {
+    title: "AreaShot",
+    img: areashot,
+    desc: "Small vibe-coded macOS menu bar app for a personal use case: one click starts a selection screenshot",
+    url: "https://github.com/frvnzz/AreaShot",
+  },
+  {
+    title: "Dot Matrix Sheet",
+    img: dotmatrix,
+    desc: "Interactive simulation of a grid of dots connected by springs, written in C with SDL2 and compiled to WebAssembly",
+    url: "https://frvnzz.github.io/Dot-Matrix-Sheet/",
   },
   {
     title: "Tower of Hanoi Solver",
@@ -50,7 +92,7 @@ const projects = [
 ---
 
 <BaseLayout title="Projects" sideBarActiveItemID="projects">
-  <h1 class="text-3xl w-full font-bold mb-5">University Projects</h1>
+  <h1 class="text-3xl w-full font-bold mb-5">Projects</h1>
 
   {
     projects.map((project, index) => (
