@@ -5,8 +5,9 @@ interface Props {
 
 const { sideBarActiveItemID } = Astro.props;
 
-// Highlight for the current page. For primary colour, use `active` instead.
-const activeClass = "bg-base-300";
+// Highlight for the current page. Newer daisyUI versions style `aria-current`
+// links as active menu items, so text colour and shadow are set here as well.
+const activeClass = "bg-base-300 text-base-content shadow-none";
 
 const links = [
   { id: "home", label: "Home", href: "/" },
