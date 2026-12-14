@@ -94,12 +94,10 @@ const projects = [
 <BaseLayout title="Projects" sideBarActiveItemID="projects">
   <h1 class="text-3xl w-full font-bold mb-5">Projects</h1>
 
-  {
-    projects.map((project, index) => (
-      <>
-        {index > 0 && <div class="divider my-0" />}
-        <HorizontalCard {...project} loading={index < 3 ? "eager" : "lazy"} />
-      </>
-    ))
-  }
+  {projects.map((project, index) => (
+    <>
+      {index > 0 && <div class="divider my-0" />}
+      <HorizontalCard {...project} loading={index < 3 ? "eager" : "lazy"} />
+    </>
+  ))}
 </BaseLayout>

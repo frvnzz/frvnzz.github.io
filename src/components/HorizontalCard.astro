@@ -18,35 +18,31 @@ const imgClass = "max-w-full md:max-w-52 rounded-lg";
 const sizes = "(min-width: 768px) 208px, 100vw";
 ---
 
-<div
-  class="rounded-lg bg-base-100 hover:shadow-xl transition ease-in-out hover:scale-[102%]"
->
+<div class="rounded-lg bg-base-100 hover:shadow-xl transition ease-in-out hover:scale-[102%]">
   <a href={url} target="_blank" rel="noopener noreferrer">
     <div class="hero-content flex-col md:flex-row">
-      {
-        typeof img === "string" ? (
-          <img
+      {typeof img === "string" ? (
+        <img
+          src={img}
+          alt=""
+          class={imgClass}
+          width={600}
+          height={300}
+          loading={loading}
+        />
+      ) : (
+        img && (
+          <Image
             src={img}
             alt=""
             class={imgClass}
-            width={600}
-            height={300}
+            width={416}
+            widths={[208, 416, 624, 832]}
+            sizes={sizes}
             loading={loading}
           />
-        ) : (
-          img && (
-            <Image
-              src={img}
-              alt=""
-              class={imgClass}
-              width={416}
-              widths={[208, 416, 624, 832]}
-              sizes={sizes}
-              loading={loading}
-            />
-          )
         )
-      }
+      )}
       <div class="grow w-full">
         <h2 class="text-xl font-bold">
           {title}
