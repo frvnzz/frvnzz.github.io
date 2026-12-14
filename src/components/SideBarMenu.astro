@@ -18,21 +18,19 @@ const links = [
 
 <nav class="grow shrink overflow-y-auto" aria-label="Main">
   <ul class="menu menu-md w-full">
-    {
-      links.map(({ id, label, href }) => {
-        const isActive = sideBarActiveItemID === id;
-        return (
-          <li class="mb-1">
-            <a
-              href={href}
-              class:list={["py-3 text-base", isActive && activeClass]}
-              aria-current={isActive ? "page" : undefined}
-            >
-              {label}
-            </a>
-          </li>
-        );
-      })
-    }
+    {links.map(({ id, label, href }) => {
+      const isActive = sideBarActiveItemID === id;
+      return (
+        <li class="mb-1">
+          <a
+            href={href}
+            class:list={["py-3 text-base", isActive && activeClass]}
+            aria-current={isActive ? "page" : undefined}
+          >
+            {label}
+          </a>
+        </li>
+      );
+    })}
   </ul>
 </nav>

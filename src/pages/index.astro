@@ -65,25 +65,25 @@ const skills = [
         href="https://github.com/frvnzz"
         target="_blank"
         rel="noopener noreferrer"
-        class="btn btn-outline">Check out my GitHub</a
+        class="btn btn-outline"
       >
+        Check out my GitHub
+      </a>
     </div>
   </div>
 
   <section class="mt-4">
     <h2 class="text-3xl font-bold mb-3">Skills &lt;/&gt;</h2>
 
-    {
-      skills.map(({ group, items }) => (
-        <>
-          <h3 class="text-xl font-bold mt-5">{group}</h3>
-          <ul class="flex flex-wrap gap-3 mt-2">
-            {items.map((item) => (
-              <li class="px-3 py-1 rounded-full border">{item}</li>
-            ))}
-          </ul>
-        </>
-      ))
-    }
+    {skills.map(({ group, items }) => (
+      <>
+        <h3 class="text-xl font-bold mt-5">{group}</h3>
+        <ul class="flex flex-wrap gap-3 mt-2">
+          {items.map((item) => (
+            <li class="px-3 py-1 rounded-full border">{item}</li>
+          ))}
+        </ul>
+      </>
+    ))}
   </section>
 </BaseLayout>

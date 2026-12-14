@@ -94,47 +94,53 @@ const languages = [
       href="https://www.ustp.at/en/study-programmes/media-digital-technologies/digital-media-management/course-contents"
       target="_blank"
       rel="noopener noreferrer"
-      class="underline">Digital Media Management</a
-    >{" "}
-    at the University of Applied Sciences St. Pölten (USTP). I like good design and
-    I am a perfectionist at heart. I love logic and problem solving and I love fixing
-    my cars.
+      class="underline"
+    >
+      Digital Media Management
+    </a>{" "}
+    at the University of Applied Sciences St. Pölten (USTP). I like good design
+    and I am a perfectionist at heart. I love logic and problem solving and I
+    love fixing my cars.
   </p>
 
   <h2 class="text-3xl w-full font-bold mb-5">Education</h2>
 
   <div class="time-line-container grid gap-4 mb-10">
-    {education.map((entry) => <TimeLineElement {...entry} />)}
+    {education.map((entry) => (
+      <TimeLineElement {...entry} />
+    ))}
   </div>
 
   <h2 class="text-3xl w-full font-bold mb-5">Experience</h2>
 
   <div class="time-line-container mb-10">
-    {experience.map((entry) => <TimeLineElement {...entry} />)}
+    {experience.map((entry) => (
+      <TimeLineElement {...entry} />
+    ))}
   </div>
 
   <h2 class="text-3xl w-full font-bold mb-5">Certifications</h2>
 
   <ul class="list-disc mx-6 mb-10 grid gap-2">
-    {
-      certifications.map(({ label, href }) => (
-        <li>
-          <a
-            href={href}
-            target="_blank"
-            rel="noopener noreferrer"
-            class="underline"
-          >
-            {label}
-          </a>
-        </li>
-      ))
-    }
+    {certifications.map(({ label, href }) => (
+      <li>
+        <a
+          href={href}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="underline"
+        >
+          {label}
+        </a>
+      </li>
+    ))}
   </ul>
 
   <h2 class="text-3xl w-full font-bold mb-5">Languages</h2>
 
   <ul class="list-disc mx-6 mb-10 grid gap-2">
-    {languages.map((language) => <li>{language}</li>)}
+    {languages.map((language) => (
+      <li>{language}</li>
+    ))}
   </ul>
 </BaseLayout>
