@@ -35,11 +35,16 @@ import { THEMES } from "../config";
       setMode(stored === "light" || stored === THEMES.light ? "light" : "dark");
     };
 
-    root.classList.remove("no-js");
-    applyStoredTheme();
+    const initRoot = () => {
+      root.classList.remove("no-js");
+      applyStoredTheme();
+    };
 
-    // Swapped-in markup carries the server-rendered default theme.
-    document.addEventListener("astro:after-swap", applyStoredTheme);
+    initRoot();
+
+    // A swap resets <html> to its server-rendered attributes, which brings
+    // back the `no-js` class and the default theme.
+    document.addEventListener("astro:after-swap", initRoot);
 
     // Delegated so the handler survives swaps without needing to re-bind.
     document.addEventListener("click", (event) => {
