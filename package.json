@@ -15,9 +15,9 @@
     "format:check": "prettier --check ."
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.4",
+    "@astrojs/sitemap": "^3.7.8",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.4.2",
+    "astro": "^7.5.1",
     "daisyui": "^5.7.50",
     "sharp": "^0.35.5",
     "tailwindcss": "^4.3.5"
