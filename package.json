@@ -18,7 +18,7 @@
     "@astrojs/sitemap": "^3.7.4",
     "@tailwindcss/vite": "^4.3.5",
     "astro": "^7.4.2",
-    "daisyui": "^5.7.50",
+    "daisyui": "^5.8.3",
     "sharp": "^0.35.5",
     "tailwindcss": "^4.3.5"
   },
